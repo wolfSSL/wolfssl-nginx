@@ -466,7 +466,7 @@ index 5ec5057..cadfed4 100644
  
  [ myca_extensions ]
  basicConstraints = critical,CA:TRUE
-+keyUsage = keyCertSign
++keyUsage = keyCertSign, digitalSignature
  EOF
  
  foreach my $name ('root', 'localhost') {
