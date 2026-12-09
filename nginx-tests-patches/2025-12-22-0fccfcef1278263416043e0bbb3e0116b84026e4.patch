@@ -554,7 +554,7 @@ index 89c6668..107d454 100644
  
  [ myca_extensions ]
  basicConstraints = critical,CA:TRUE
-+keyUsage = keyCertSign
++keyUsage = keyCertSign, digitalSignature
  EOF
  
  foreach my $name ('root', 'localhost') {
